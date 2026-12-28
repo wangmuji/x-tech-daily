@@ -12,6 +12,7 @@
 每期存放在 `daily/YYYY-MM-DD.md`，按北京时间命名。下方按日期倒序列出已发布的日报。
 
 <!-- daily-index -->
+- [2026-12-28 · BSD 猜想、AI Studio 免费部署、Grok 芯片设计](daily/2026-12-28.md)
 - [2026-12-27 · 特斯拉语音控制、AI 科研开放性、SpaceX 招聘](daily/2026-12-27.md)
 - [2026-12-26 · Antigravity 中文界面、SpaceX 模型训练规模](daily/2026-12-26.md)
 - [2026-12-25 · Google AI Studio 应用量、Seedance 2.6 视频评测、Mistral 编程助手更新](daily/2026-12-25.md)
