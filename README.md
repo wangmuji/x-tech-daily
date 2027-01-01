@@ -12,6 +12,7 @@
 每期存放在 `daily/YYYY-MM-DD.md`，按北京时间命名。下方按日期倒序列出已发布的日报。
 
 <!-- daily-index -->
+- [2027-01-01 · Qwen-Audio-4、River-1-Base 开放权重](daily/2027-01-01.md)
 - [2026-12-31 · Anthropic 安全投入、Blackwell GPU 运行规模](daily/2026-12-31.md)
 - [2026-12-30 · Claude 停用设备检查、Codex 空间音效演示](daily/2026-12-30.md)
 - [2026-12-29 · Codex 云端预览、MAGI-2 开放权重、星舰运力预测](daily/2026-12-29.md)
